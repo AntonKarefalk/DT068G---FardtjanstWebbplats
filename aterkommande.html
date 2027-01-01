@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Startsida - Färdtjänst</title>
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Färdtjänst</h1>
+            <nav>
+                <a href="index.html">Startsida</a>
+                <a href="boka.html">Boka resa</a>
+                <a href="aterkommande.html">Återkommande resa</a>
+                <a href="resor.html">Mina resor</a>
+                <a href="profil.html">Min profil</a>
+                <a href="om-fardtjanst.html">Om färdtjänst</a>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Boka återkommande resa</h2>
+            <p>Vill du boka samma resa flera gånger?</p>
+            <p>Här kan du välja vilka dagar och under vilken period du vill resa.</p>
+
+            <form>
+                <section>
+                    <h2>Planera din resa</h2>
+                    <label for="From">Från:</label>
+                    <input type="text" id="from" name="from" placeholder="Ange adress" required>
+
+                    <label for="to">Till:</label>
+                    <input type="text" id="to" name="to" placeholder="Ange destination" required>
+
+                    <label for="time">Avgångstid:</label>
+                    <input type="time" id="time" name="time" required>
+                </section>
+            </form>
+        </main>
+    </body>
+</html>
